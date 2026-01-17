@@ -1,0 +1,15 @@
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/bin/Debug/net6.0/MiCalculadora
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/bin/Debug/net6.0/MiCalculadora.deps.json
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/bin/Debug/net6.0/MiCalculadora.runtimeconfig.json
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/bin/Debug/net6.0/MiCalculadora.dll
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/bin/Debug/net6.0/MiCalculadora.pdb
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/MiCalculadora.csproj.AssemblyReference.cache
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/MiCalculadora.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/MiCalculadora.AssemblyInfoInputs.cache
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/MiCalculadora.AssemblyInfo.cs
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/MiCalculadora.csproj.CoreCompileInputs.cache
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/MiCalculadora.dll
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/refint/MiCalculadora.dll
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/MiCalculadora.pdb
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/MiCalculadora.genruntimeconfig.cache
+/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/obj/Debug/net6.0/ref/MiCalculadora.dll

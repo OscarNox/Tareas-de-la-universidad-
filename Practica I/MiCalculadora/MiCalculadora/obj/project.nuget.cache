@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "fEya7jMRm4yHVAoRB0/aYEL6bss/N3NOjDlKCtdki/UpGWBIdsB0Lh0LxUiMxxEnIjkedNIOTmXguSkz+osZjg==",
+  "success": true,
+  "projectFilePath": "/Users/macuser/Library/CloudStorage/OneDrive-UniversidadTecnologicadelCibaoOriental(2)/Universidad/2026/Practica I/MiCalculadora/MiCalculadora/MiCalculadora.csproj",
+  "expectedPackageFiles": [
+    "/Users/macuser/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/macuser/.nuget/packages/microsoft.netcore.app.host.osx-x64/6.0.31/microsoft.netcore.app.host.osx-x64.6.0.31.nupkg.sha512",
+    "/Users/macuser/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
